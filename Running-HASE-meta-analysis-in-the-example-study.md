@@ -1,3 +1,5 @@
+This short guide was created with the [wiki of the upstream repository](https://github.com/roshchupkin/hase/wiki/HD-Meta-analysis-GWAS) as a reference.
+
 For meta-analysis, start by downloading the required reference panel, creating mapper files, encoding genotype and phenotype data, and calculating partial derivatives:
 ```
 # Download the reference panel from Dropbox
